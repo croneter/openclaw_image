@@ -3,5 +3,5 @@ FROM ghcr.io/openclaw/openclaw:${BASE_VERSION}
 USER root
 RUN apt-get update \
   && apt-get install -y --no-install-recommends openssh-client \
-  && rm -rf /var/lib/apt/lists/*; \
+  && rm -rf /var/lib/apt/lists/*
 USER node
