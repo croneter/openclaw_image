@@ -24,5 +24,5 @@ ghcr.io/croneter/openclaw-ssh:latest
 
 Drop-in replacement for the upstream image `ghcr.io/openclaw/openclaw`:
 ```
-image: ghcr.io/croneter/openclaw-ssh
+image: ghcr.io/croneter/openclaw
 ```
